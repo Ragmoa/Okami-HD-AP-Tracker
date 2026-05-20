@@ -1,0 +1,7 @@
+{
+    "name":"Okami HD AP Tracker",
+    "game_name":"Okami HD",
+    "package_uid":"ecb828b0-5fe1-4b6b-abd7-76090cc38be0",
+    "platform":"ap",
+    "min_poptracker_version":"0.35.1"
+}

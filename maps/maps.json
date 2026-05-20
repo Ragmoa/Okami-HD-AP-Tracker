@@ -1,0 +1,62 @@
+[
+    {
+        "name": "Kamiki Village",
+        "location_size": 10,
+        "location_border_thickness": 3,
+        "img": "images/maps/kamiki_village.png"
+    },
+    {
+        "name": "River of the Heavens",
+        "location_size": 10,
+        "location_border_thickness": 3,
+        "img": "images/maps/river_of_the_heavens.png"
+    },
+    {
+        "name": "Cave of Nagi",
+        "location_size": 10,
+        "location_border_thickness": 3,
+        "img": "images/maps/cave_of_nagi.png"
+    },
+    {
+        "name": "Shinshu Field",
+        "location_size": 10,
+        "location_border_thickness": 3,
+        "img": "images/maps/shinshu_field.png"
+    },
+    {
+        "name": "Hana Valley",
+        "location_size": 10,
+        "location_border_thickness": 3,
+        "img": "images/maps/hana_valley.png"
+    },
+    {
+        "name": "Agata Forest",
+        "location_size": 10,
+        "location_border_thickness": 3,
+        "img": "images/maps/agata_forest.png"
+    },
+    {
+        "name": "Tsuta Ruins 1F",
+        "location_size": 10,
+        "location_border_thickness": 3,
+        "img": "images/maps/tsuta_ruins_1f.png"
+    },
+    {
+        "name": "Tsuta Ruins 2F",
+        "location_size": 10,
+        "location_border_thickness": 3,
+        "img": "images/maps/tsuta_ruins_2f.png"
+    },
+    {
+        "name": "Tsuta Ruins 3F",
+        "location_size": 10,
+        "location_border_thickness": 3,
+        "img": "images/maps/tsuta_ruins_3f.png"
+    },
+    {
+        "name": "Tsuta Ruins 4F",
+        "location_size": 10,
+        "location_border_thickness": 3,
+        "img": "images/maps/tsuta_ruins_4f.png"
+    },
+]

@@ -1,0 +1,94 @@
+[
+    {
+        "name": "Rejuvenation",
+        "type": "toggle",
+        "img": "images/brushes/rejuvenation.png",
+        "codes": "Rejuvenation"
+    },
+    {
+        "name": "Power Slash",
+        "type": "consumable",
+        "max_quantity": 3,
+        "img": "images/brushes/power_slash.png",
+        "codes": "PowerSlash,ProgressivePowerSlash"
+    },
+    {
+        "name": "Sunrise",
+        "type": "toggle",
+        "img": "images/brushes/sunrise.png",
+        "codes": "Sunrise"
+    },
+    {
+        "name": "Greensprout (Bloom)",
+        "type": "toggle",
+        "img": "images/brushes/bloom.png",
+        "codes": "Bloom"
+    },
+    {
+        "name": "Greensprout (Waterlily)",
+        "type": "toggle",
+        "img": "images/brushes/waterlily.png",
+        "codes": "Waterlily"
+    },
+    {
+        "name": "Greensprout (Vine)",
+        "type": "toggle",
+        "img": "images/brushes/vine.png",
+        "codes": "Vine"
+    },
+    {
+        "name": "Cherry Bomb",
+        "type": "consumable",
+        "max_quantity": 3,
+        "img": "images/brushes/cherry_bomb.png",
+        "codes": "PowerSlash,ProgressiveCherryBomb"
+    },
+    {
+        "name": "Waterspout",
+        "type": "toggle",
+        "img": "images/brushes/waterspout.png",
+        "codes": "Waterspout"
+    },
+    {
+        "name": "Galestorm",
+        "type": "toggle",
+        "img": "images/brushes/galestorm.png",
+        "codes": "Galestorm"
+    },
+    {
+        "name": "Crescent",
+        "type": "toggle",
+        "img": "images/brushes/crescent.png",
+        "codes": "Crescent"
+    },
+    {
+        "name": "Inferno",
+        "type": "toggle",
+        "img": "images/brushes/inferno.png",
+        "codes": "Inferno"
+    },
+    {
+        "name": "Veil Of Mist",
+        "type": "toggle",
+        "img": "images/brushes/veil_of_mist.png",
+        "codes": "VeilOfMist"
+    },
+    {
+        "name": "Thunderstorm",
+        "type": "toggle",
+        "img": "images/brushes/thunderstorm.png",
+        "codes": "ThunderStorm"
+    },
+    {
+        "name":"Catwalk",
+        "type": "toggle",
+        "img": "images/brushes/catwlak.png",
+        "codes": "Catwalk"
+    },
+    {
+        "name": "Blizzard",
+        "type": "toggle",
+        "img": "images/brushes/blizzard.png",
+        "codes": "Blizzard"
+    }
+]
