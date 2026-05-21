@@ -3,92 +3,92 @@
         "name": "Rejuvenation",
         "type": "toggle",
         "img": "images/brushes/rejuvenation.png",
-        "codes": "Rejuvenation"
+        "codes": "Rejuvenation,rejuvenation"
     },
     {
         "name": "Power Slash",
         "type": "consumable",
         "max_quantity": 3,
         "img": "images/brushes/power_slash.png",
-        "codes": "PowerSlash,ProgressivePowerSlash"
+        "codes": "PowerSlash,ProgressivePowerSlash,progressivepowerslash"
     },
     {
         "name": "Sunrise",
         "type": "toggle",
         "img": "images/brushes/sunrise.png",
-        "codes": "Sunrise"
+        "codes": "Sunrise,sunrise"
     },
     {
         "name": "Greensprout (Bloom)",
         "type": "toggle",
         "img": "images/brushes/bloom.png",
-        "codes": "Bloom"
+        "codes": "Bloom,greensprout(bloom)"
     },
     {
         "name": "Greensprout (Waterlily)",
         "type": "toggle",
         "img": "images/brushes/waterlily.png",
-        "codes": "Waterlily"
+        "codes": "Waterlily,greensprout(waterlily)"
     },
     {
         "name": "Greensprout (Vine)",
         "type": "toggle",
         "img": "images/brushes/vine.png",
-        "codes": "Vine"
+        "codes": "Vine,greensprout(vine)"
     },
     {
         "name": "Cherry Bomb",
         "type": "consumable",
         "max_quantity": 3,
         "img": "images/brushes/cherry_bomb.png",
-        "codes": "PowerSlash,ProgressiveCherryBomb"
+        "codes": "PowerSlash,ProgressiveCherryBomb,progressivecherrybomb"
     },
     {
         "name": "Waterspout",
         "type": "toggle",
         "img": "images/brushes/waterspout.png",
-        "codes": "Waterspout"
+        "codes": "Waterspout,waterspout"
     },
     {
         "name": "Galestorm",
         "type": "toggle",
         "img": "images/brushes/galestorm.png",
-        "codes": "Galestorm"
+        "codes": "Galestorm,galestorm"
     },
     {
         "name": "Crescent",
         "type": "toggle",
         "img": "images/brushes/crescent.png",
-        "codes": "Crescent"
+        "codes": "Crescent,crescent"
     },
     {
         "name": "Inferno",
         "type": "toggle",
         "img": "images/brushes/inferno.png",
-        "codes": "Inferno"
+        "codes": "Inferno,inferno"
     },
     {
         "name": "Veil Of Mist",
         "type": "toggle",
         "img": "images/brushes/veil_of_mist.png",
-        "codes": "VeilOfMist"
+        "codes": "VeilOfMist,veilofmist"
     },
     {
         "name": "Thunderstorm",
         "type": "toggle",
         "img": "images/brushes/thunderstorm.png",
-        "codes": "ThunderStorm"
+        "codes": "ThunderStorm,thunderstorm"
     },
     {
         "name":"Catwalk",
         "type": "toggle",
-        "img": "images/brushes/catwlak.png",
-        "codes": "Catwalk"
+        "img": "images/brushes/catwalk.png",
+        "codes": "Catwalk,catwalk"
     },
     {
         "name": "Blizzard",
         "type": "toggle",
         "img": "images/brushes/blizzard.png",
-        "codes": "Blizzard"
+        "codes": "Blizzard,blizzard"
     }
 ]

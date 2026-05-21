@@ -1,0 +1,21 @@
+{
+  "items": {
+    "type": "array",
+    "orientation": "horizontal",
+    "content": [
+      {
+        "type": "itemgrid",
+        "h_alignment": "left",
+        "item_margin": 2,
+        "rows": [
+          ["sunrise","rejuvenation","progressivepowerslash","greensprout(bloom)","progressivecherrybomb"],
+          ["greensprout(waterlily)","greensprout(vine)","waterspout","crescent","galestorm"],
+          ["inferno","veilofmist","catwalk","thunderstorm","blizzard"],
+          ["divineretribution","snarlingbeast","infinityjudge","trinitymirror","solarflare"],
+           ["devoutbeads","lifebeads","exorcismbeads","resurrectionbeads","tundrabeads"],
+           ["tsumugari","sevenstrike","bladeofkusanagi","eightwonder","thunderedge"]
+        ]
+      }
+    ]
+  }
+}

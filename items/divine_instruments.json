@@ -2,91 +2,91 @@
     {
         "name": "Divine Retribution",
         "type": "toggle",
-        "codes": "DivineRetribution",
+        "codes": "DivineRetribution,divineretribution",
         "img": "images/weapons/divine_retribution.png"
     },
     {
         "name": "Snarling Beast",
         "type": "toggle",
-        "codes": "SnarlingBeast",
+        "codes": "SnarlingBeast,snarlingbeast",
         "img": "images/weapons/snarling_beast.png"
     },
     {
         "name": "Ininity Judge",
         "type": "toggle",
-        "codes": "InfinityJudge",
+        "codes": "InfinityJudge,infinityjudge",
         "img": "images/weapons/infinity_judge.png"
     },
     {
         "name": "Trinity Mirror",
         "type": "toggle",
-        "codes": "TrinityMirror",
+        "codes": "TrinityMirror,trinitymirror",
         "img": "images/weapons/trinity_mirror.png"
     },
     {
         "name": "Solar Flare",
         "type": "toggle",
-        "codes": "SolarFlare",
+        "codes": "SolarFlare,solarflare",
         "img": "images/weapons/solar_flare.png"
     },
     {
         "name": "Devout Beads",
         "type": "toggle",
-        "codes": "DevoutBeads",
+        "codes": "DevoutBeads,devoutbeads",
         "img": "images/weapons/devout_beads.png"
     },
     {
         "name": "Life Beads",
         "type": "toggle",
-        "codes": "LifeBeads",
+        "codes": "LifeBeads,lifebeads",
         "img": "images/weapons/life_beads.png"
     },
     {
         "name": "Exorcism Beads",
         "type": "toggle",
-        "codes": "ExorcismBeads",
+        "codes": "ExorcismBeads,exorcismbeads",
         "img": "images/weapons/exorcism_beads.png"
     },
     {
         "name": "Resurrection Beads",
         "type": "toggle",
-        "codes": "ResurrectionBeads",
+        "codes": "ResurrectionBeads,resurrectionbeads",
         "img": "images/weapons/resurrection_beads.png"
     },
     {
         "name": "Tundra Beads",
         "type": "toggle",
-        "codes": "TundraBeads",
+        "codes": "TundraBeads,tundrabeads",
         "img": "images/weapons/tundra_beads.png"
     },
     {
         "name": "Tsumugari",
         "type": "toggle",
-        "codes": "Tsumugari",
+        "codes": "Tsumugari,tsumugari",
         "img": "images/weapons/tsumugari.png"
     },
     {
         "name": "Seven Strike",
         "type": "toggle",
-        "codes": "SevenStrike",
+        "codes": "SevenStrike,sevenstrike",
         "img": "images/weapons/seven_strike.png"
     },
     {
         "name": "Blade of Kusanagi",
         "type": "toggle",
-        "codes": "BladeOfKusanagi",
+        "codes": "BladeOfKusanagi,bladeofkusanagi",
         "img": "images/weapons/blade_of_kusanagi.png"
     },
     {
         "name": "Eighth Wonder",
         "type": "toggle",
-        "codes": "Eighth Wonder",
+        "codes": "Eighth Wonder,eightwonder",
         "img": "images/weapons/eighth_wonder.png"
     },
     {
         "name": "Thunder Edge",
         "type": "toggle",
-        "codes": "ThunderEdge",
+        "codes": "ThunderEdge,thunderedge",
         "img": "images/weapons/thunder_edge.png"
     },
     {
@@ -97,23 +97,23 @@
         "stages": [
             {
                 "img": "images/weapons/divine_retribution.png",
-                "codes": "DivineRetribution,ProgressiveMirror"
+                "codes": "DivineRetribution,ProgressiveMirror,progressivemirror"
             },
             {
                 "img": "images/weapons/snarling_beast.png",
-                "codes": "SnarlingBeast,ProgressiveMirror"
+                "codes": "SnarlingBeast,ProgressiveMirror,progressivemirror"
             },
             {
                 "img": "images/weapons/infinity_judge.png",
-                "codes": "InfinityJudge,ProgressiveMirror"
+                "codes": "InfinityJudge,ProgressiveMirror,progressivemirror"
             },
             {
                 "img": "images/weapons/trinity_mirror.png",
-                "codes": "TrinityMirror,ProgressiveMirror"
+                "codes": "TrinityMirror,ProgressiveMirror,progressivemirror"
             },
             {
                 "img": "images/weapons/solar_flare.png",
-                "codes": "SolarFlare,ProgressiveMirror"
+                "codes": "SolarFlare,ProgressiveMirror,progressivemirror"
             }
         ]
     },
@@ -125,23 +125,23 @@
         "stages": [
             {
                 "img": "images/weapons/devout_beads.png",
-                "codes": "DevoutBeads,ProgressiveRosary"
+                "codes": "DevoutBeads,ProgressiveRosary,progressiverosary"
             },
             {
                 "img": "images/weapons/life_beads.png",
-                "codes": "LifeBeads,ProgressiveRosary"
+                "codes": "LifeBeads,ProgressiveRosary,progressiverosary"
             },
             {
                 "img": "images/weapons/exorcism_beads.png",
-                "codes": "ExorcismBeads,ProgressiveRosary"
+                "codes": "ExorcismBeads,ProgressiveRosary,progressiverosary"
             },
             {
                 "img": "images/weapons/resurrection_beads.png",
-                "codes": "ResurrectionBeads,ProgressiveRosary"
+                "codes": "ResurrectionBeads,ProgressiveRosary,progressiverosary"
             },
             {
                 "img": "images/weapons/tundra_beads.png",
-                "codes": "TundraBeads,ProgressiveRosary"
+                "codes": "TundraBeads,ProgressiveRosary,progressiverosary"
             }
         ]
     },
@@ -153,23 +153,23 @@
         "stages": [
             {
                 "img": "images/weapons/tsumugari.png",
-                "codes": "Tsumugari,ProgressiveSword"
+                "codes": "Tsumugari,ProgressiveSword,progressivesword"
             },
             {
                 "img": "images/weapons/seven_strike.png",
-                "codes": "SevenStrike,ProgressiveSword"
+                "codes": "SevenStrike,ProgressiveSword,progressivesword"
             },
             {
                 "img": "images/weapons/blade_of_kusanagi.png",
-                "codes": "BladeOfKusanagi,ProgressiveSword"
+                "codes": "BladeOfKusanagi,ProgressiveSword,progressivesword"
             },
             {
                 "img": "images/weapons/eighth_wonder.png",
-                "codes": "EighthWonder,ProgressiveSword"
+                "codes": "EighthWonder,ProgressiveSword,progressivesword"
             },
             {
                 "img": "images/weapons/thunder_edge.png",
-                "codes": "ThunderEdge,ProgressiveSword"
+                "codes": "ThunderEdge,ProgressiveSword,progressivesword"
             }
         ]
     }

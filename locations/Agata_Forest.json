@@ -1,0 +1,663 @@
+[
+  {
+    "name": "Agata Forest",
+    "children": [
+      {
+        "name": "Burning Chest near Madame Fawn's 1",
+        "sections": [
+          {
+            "name": "Burning Chest near Madame Fawn's 1",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Burning Chest near Madame Fawn's 2",
+        "sections": [
+          {
+            "name": "Burning Chest near Madame Fawn's 2",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Burning Chest near Madame Fawn's 3",
+        "sections": [
+          {
+            "name": "Burning Chest near Madame Fawn's 3",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Ledge chest near Madame Fawn's ",
+        "sections": [
+          {
+            "name": "Ledge chest near Madame Fawn's ",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Restore Guardian Sapling",
+        "sections": [
+          {
+            "name": "Restore Guardian Sapling",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Defeat Waka",
+        "sections": [
+          {
+            "name": "Defeat Waka",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Treasure Bud near big rocks",
+        "sections": [
+          {
+            "name": "Treasure Bud near big rocks",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Treasure Bud on lone tree island next to big rocks",
+        "sections": [
+          {
+            "name": "Treasure Bud on lone tree island next to big rocks",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Treasure Bud near big rocks 2",
+        "sections": [
+          {
+            "name": "Treasure Bud near big rocks 2",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Treasure Bud on lone tree island near Kokari",
+        "sections": [
+          {
+            "name": "Treasure Bud on lone tree island near Kokari",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Treasure Bud near Karude's house",
+        "sections": [
+          {
+            "name": "Treasure Bud near Karude's house",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Treasure Bud near Karude's house cursed patch",
+        "sections": [
+          {
+            "name": "Treasure Bud near Karude's house cursed patch",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Treasure Bud near waterfall",
+        "sections": [
+          {
+            "name": "Treasure Bud near waterfall",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Treasure Bud near Mme. Fawn's Cave",
+        "sections": [
+          {
+            "name": "Treasure Bud near Mme. Fawn's Cave",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Treasure Bud on center lone tree island",
+        "sections": [
+          {
+            "name": "Treasure Bud on center lone tree island",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Treasure Bud inside tree at Hitoshio Spring",
+        "sections": [
+          {
+            "name": "Treasure Bud inside tree at Hitoshio Spring",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Chest at Guardian Sapling",
+        "sections": [
+          {
+            "name": "Chest at Guardian Sapling",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Buried chest on ledge near Tsuta Ruins Entrance",
+        "sections": [
+          {
+            "name": "Buried chest on ledge near Tsuta Ruins Entrance",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Chest on top of the big tree at Hitoshio Spring",
+        "sections": [
+          {
+            "name": "Chest on top of the big tree at Hitoshio Spring",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Freestanding stray Bead",
+        "sections": [
+          {
+            "name": "Freestanding stray Bead",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Freestanding Bull Horn",
+        "sections": [
+          {
+            "name": "Freestanding Bull Horn",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Buried Chest on Lake shore",
+        "sections": [
+          {
+            "name": "Buried Chest on Lake shore",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Buried Chest behind Karude's house",
+        "sections": [
+          {
+            "name": "Buried Chest behind Karude's house",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Buried Chest on center lone tree island",
+        "sections": [
+          {
+            "name": "Buried Chest on center lone tree island",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Chest under leaf pile near Shinshu Field entrance",
+        "sections": [
+          {
+            "name": "Chest under leaf pile near Shinshu Field entrance",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Buried Chest under leaf pile near shortcut",
+        "sections": [
+          {
+            "name": "Buried Chest under leaf pile near shortcut",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Chest under leaf pile near river",
+        "sections": [
+          {
+            "name": "Chest under leaf pile near river",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Buried chest near Tsuta Ruins entrance",
+        "sections": [
+          {
+            "name": "Buried chest near Tsuta Ruins entrance",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Chest after Bridge cutscene",
+        "sections": [
+          {
+            "name": "Chest after Bridge cutscene",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Chest near Kiba",
+        "sections": [
+          {
+            "name": "Chest near Kiba",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Chest near Tusta ruins door",
+        "sections": [
+          {
+            "name": "Chest near Tusta ruins door",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Fish Giant Salmon with Kokari",
+        "sections": [
+          {
+            "name": "Fish Giant Salmon with Kokari",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Yumigami",
+        "sections": [
+          {
+            "name": "Yumigami",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Shop Slot 1",
+        "sections": [
+          {
+            "name": "Shop Slot 1",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Open Ruins Door",
+        "sections": [
+          {
+            "name": "Open Ruins Door",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Repair Bridge with Kokari",
+        "sections": [
+          {
+            "name": "Repair Bridge with Kokari",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Fill Kushi's Barrel",
+        "sections": [
+          {
+            "name": "Fill Kushi's Barrel",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Fight with Susano",
+        "sections": [
+          {
+            "name": "Fight with Susano",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Fish Whopper with Kokari",
+        "sections": [
+          {
+            "name": "Fish Whopper with Kokari",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Get Orb from Ume",
+        "sections": [
+          {
+            "name": "Get Orb from Ume",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      {
+        "name": "Open shortcut to Shinshu Field",
+        "sections": [
+          {
+            "name": "Open shortcut to Shinshu Field",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Agata Forest",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      }
+    ]
+  }
+]

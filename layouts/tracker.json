@@ -1,0 +1,88 @@
+{
+  "tracker_default": {
+    "type": "container",
+    "background": "#212121",
+    "content": {
+      "type": "dock",
+      "dropshadow": true,
+      "content": [
+        {
+          "type": "group",
+          "header": "Items",
+          "dock": "left",
+          "content": {
+            "type": "layout",
+            "key": "items"
+          }
+        },
+        {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Eastern Nippon",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "Kamiki Village",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "Kamiki Village"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "River of the Heavens",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "River of the Heavens"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Cave of Nagi",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "Cave of Nagi"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Shinshu Field",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "Shinshu Field"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Hana Valley",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "Hana Valley"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Agata Forest",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "Agata Forest"
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
