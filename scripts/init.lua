@@ -21,6 +21,10 @@ end
 if PopVersion and PopVersion >= "0.23.0" then
     Tracker:AddLocations("locations/dungeons.json")
     Tracker:AddLocations("locations/Kamiki_Village.json")
+    Tracker:AddLocations("locations/Shinshu_Field.json")
+    Tracker:AddLocations("locations/River_of_the_Heavens.json")
+     Tracker:AddLocations("locations/Cave_of_Nagi.json")
+     Tracker:AddLocations("locations/Agata_Forest.json")
 end
 
 -- Layout

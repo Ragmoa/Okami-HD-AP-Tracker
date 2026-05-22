@@ -1,1 +1,55 @@
-[{"name": "River of the Heavens", "children": [{"name": "Ledge Chest", "sections": [{"name": "Ledge Chest", "item_count": 1}], "map_locations": [{"map": "River of the Heavens", "x": 0, "y": 0}]}, {"name": "Yomigami", "sections": [{"name": "Yomigami", "item_count": 1}], "map_locations": [{"map": "River of the Heavens", "x": 0, "y": 0}]}, {"name": "Restoring the River", "sections": [{"name": "Restoring the River", "item_count": 1}], "map_locations": [{"map": "River of the Heavens", "x": 0, "y": 0}]}, {"name": "Astral Pouch", "sections": [{"name": "Astral Pouch", "item_count": 1}], "map_locations": [{"map": "River of the Heavens", "x": 0, "y": 0}]}]}]
+[
+  {
+    "name": "River of the Heavens",
+    "children": [
+      {
+        "name": "Ledge Chest",
+        "sections": [
+          {
+            "name": "Ledge Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "River of the Heavens",
+            "x": 525,
+            "y": 575
+          }
+        ]
+      },
+      {
+        "name": "Yomigami",
+        "sections": [
+          {
+            "name": "Yomigami",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "River of the Heavens",
+            "x": 600,
+            "y": 485
+          }
+        ]
+      },
+      {
+        "name": "Astral Pouch",
+        "sections": [
+          {
+            "name": "Astral Pouch",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "River of the Heavens",
+            "x": 500,
+            "y": 325
+          }
+        ]
+      }
+    ]
+  }
+]

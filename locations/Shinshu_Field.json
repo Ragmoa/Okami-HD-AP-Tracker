@@ -1,1 +1,343 @@
-[{"name": "Shinshu Field", "children": [{"name": "Restore Guardian Sapling", "sections": [{"name": "Restore Guardian Sapling", "item_count": 1}], "map_locations": [{"map": "Shinshu Field", "x": 0, "y": 0}]}, {"name": "Buried chest near Guardian Sapling", "sections": [{"name": "Buried chest near Guardian Sapling", "item_count": 1}], "map_locations": [{"map": "Shinshu Field", "x": 0, "y": 0}]}, {"name": "Freestanding chest behind Guardian Sapling", "sections": [{"name": "Freestanding chest behind Guardian Sapling", "item_count": 1}], "map_locations": [{"map": "Shinshu Field", "x": 0, "y": 0}]}, {"name": "Buried chest near Tama's house", "sections": [{"name": "Buried chest near Tama's house", "item_count": 1}], "map_locations": [{"map": "Shinshu Field", "x": 0, "y": 0}]}, {"name": "Buried chest near Lake", "sections": [{"name": "Buried chest near Lake", "item_count": 1}], "map_locations": [{"map": "Shinshu Field", "x": 0, "y": 0}]}, {"name": "Chest Under Bombable ground near Agata Forest", "sections": [{"name": "Chest Under Bombable ground near Agata Forest", "item_count": 1}], "map_locations": [{"map": "Shinshu Field", "x": 0, "y": 0}]}, {"name": "Buried chest near Dojo", "sections": [{"name": "Buried chest near Dojo", "item_count": 1}], "map_locations": [{"map": "Shinshu Field", "x": 0, "y": 0}]}, {"name": "Chest after devil gate", "sections": [{"name": "Chest after devil gate", "item_count": 1}], "map_locations": [{"map": "Shinshu Field", "x": 0, "y": 0}]}, {"name": "Buried chest on ledge", "sections": [{"name": "Buried chest on ledge", "item_count": 1}], "map_locations": [{"map": "Shinshu Field", "x": 0, "y": 0}]}, {"name": "Buried chest near Ovens", "sections": [{"name": "Buried chest near Ovens", "item_count": 1}], "map_locations": [{"map": "Shinshu Field", "x": 0, "y": 0}]}, {"name": "In Bombable cave near Tama's house", "sections": [{"name": "In Bombable cave near Tama's house", "item_count": 1}], "map_locations": [{"map": "Shinshu Field", "x": 0, "y": 0}]}, {"name": "In Bombable cave near cat statue", "sections": [{"name": "In Bombable cave near cat statue", "item_count": 1}], "map_locations": [{"map": "Shinshu Field", "x": 0, "y": 0}]}, {"name": "Buried Chest in leaf pile near Tama's house", "sections": [{"name": "Buried Chest in leaf pile near Tama's house", "item_count": 1}], "map_locations": [{"map": "Shinshu Field", "x": 0, "y": 0}]}, {"name": "Chest on Big Torii", "sections": [{"name": "Chest on Big Torii", "item_count": 1}], "map_locations": [{"map": "Shinshu Field", "x": 0, "y": 0}]}, {"name": "Freestanding chest in front of guardian sapling", "sections": [{"name": "Freestanding chest in front of guardian sapling", "item_count": 1}], "map_locations": [{"map": "Shinshu Field", "x": 0, "y": 0}]}, {"name": "Freestanding chest near Agata Forest Cave", "sections": [{"name": "Freestanding chest near Agata Forest Cave", "item_count": 1}], "map_locations": [{"map": "Shinshu Field", "x": 0, "y": 0}]}, {"name": "Freestanding chest near Tama's house", "sections": [{"name": "Freestanding chest near Tama's house", "item_count": 1}], "map_locations": [{"map": "Shinshu Field", "x": 0, "y": 0}]}, {"name": "Buried Chest in burning leaf pile behind Dojo", "sections": [{"name": "Buried Chest in burning leaf pile behind Dojo", "item_count": 1}], "map_locations": [{"map": "Shinshu Field", "x": 0, "y": 0}]}, {"name": "Shop Slot 1", "sections": [{"name": "Shop Slot 1", "item_count": 1}], "map_locations": [{"map": "Shinshu Field", "x": 0, "y": 0}]}, {"name": "Climb on plateau", "sections": [{"name": "Climb on plateau", "item_count": 1}], "map_locations": [{"map": "Shinshu Field", "x": 0, "y": 0}]}, {"name": "Clear Devil gate near Dojo", "sections": [{"name": "Clear Devil gate near Dojo", "item_count": 1}], "map_locations": [{"map": "Shinshu Field", "x": 0, "y": 0}]}, {"name": "Open Entrance to Agata Forest", "sections": [{"name": "Open Entrance to Agata Forest", "item_count": 1}], "map_locations": [{"map": "Shinshu Field", "x": 0, "y": 0}]}, {"name": "Bakigami", "sections": [{"name": "Bakigami", "item_count": 1}], "map_locations": [{"map": "Shinshu Field", "x": 0, "y": 0}]}, {"name": "Buried Chest on Plateau near Ovens", "sections": [{"name": "Buried Chest on Plateau near Ovens", "item_count": 1}], "map_locations": [{"map": "Shinshu Field", "x": 0, "y": 0}]}, {"name": "Buried Chest on Plateau near Eastmost Clover", "sections": [{"name": "Buried Chest on Plateau near Eastmost Clover", "item_count": 1}], "map_locations": [{"map": "Shinshu Field", "x": 0, "y": 0}]}, {"name": "Freestanding chest on Plateau behind Thunderhead", "sections": [{"name": "Freestanding chest on Plateau behind Thunderhead", "item_count": 1}], "map_locations": [{"map": "Shinshu Field", "x": 0, "y": 0}]}, {"name": "Buried Chest on Plateau near Thunderhead", "sections": [{"name": "Buried Chest on Plateau near Thunderhead", "item_count": 1}], "map_locations": [{"map": "Shinshu Field", "x": 0, "y": 0}]}]}]
+[
+  {
+    "name": "Shinshu Field",
+    "children": [
+      {
+        "name": "Buried chest near Guardian Sapling",
+        "sections": [
+          {
+            "name": "Buried chest near Guardian Sapling",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Shinshu Field",
+            "x": 434,
+            "y": 333
+          }
+        ]
+      },
+      {
+        "name": "Freestanding chest behind Guardian Sapling",
+        "sections": [
+          {
+            "name": "Freestanding chest behind Guardian Sapling",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Shinshu Field",
+            "x": 505,
+            "y": 394
+          }
+        ]
+      },
+      {
+        "name": "Buried chest near Tama's house",
+        "sections": [
+          {
+            "name": "Buried chest near Tama's house",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Shinshu Field",
+            "x": 720,
+            "y": 637
+          }
+        ]
+      },
+      {
+        "name": "Buried chest near Lake",
+        "sections": [
+          {
+            "name": "Buried chest near Lake",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Shinshu Field",
+            "x": 514,
+            "y": 761
+          }
+        ]
+      },
+      {
+        "name": "Chest Under Bombable ground near Agata Forest",
+        "sections": [
+          {
+            "name": "Chest Under Bombable ground near Agata Forest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Shinshu Field",
+            "x": 461,
+            "y": 842
+          }
+        ]
+      },
+      {
+        "name": "Buried chest near Dojo",
+        "sections": [
+          {
+            "name": "Buried chest near Dojo",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Shinshu Field",
+            "x": 289,
+            "y": 585
+          }
+        ]
+      },
+      {
+        "name": "Chest after devil gate",
+        "sections": [
+          {
+            "name": "Chest after devil gate",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Shinshu Field",
+            "x": 391,
+            "y": 574
+          }
+        ]
+      },
+      {
+        "name": "Buried chest on ledge",
+        "sections": [
+          {
+            "name": "Buried chest on ledge",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Shinshu Field",
+            "x": 518,
+            "y": 504
+          }
+        ]
+      },
+      {
+        "name": "Buried chest near Ovens",
+        "sections": [
+          {
+            "name": "Buried chest near Ovens",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Shinshu Field",
+            "x": 414,
+            "y": 144
+          }
+        ]
+      },
+      {
+        "name": "In Bombable cave near Tama's house",
+        "sections": [
+          {
+            "name": "In Bombable cave near Tama's house",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Shinshu Field",
+            "x": 774,
+            "y": 565
+          }
+        ]
+      },
+      {
+        "name": "In Bombable cave near cat statue",
+        "sections": [
+          {
+            "name": "In Bombable cave near cat statue",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Shinshu Field",
+            "x": 642,
+            "y": 385
+          }
+        ]
+      },
+      {
+        "name": "Buried Chest in leaf pile near Tama's house",
+        "sections": [
+          {
+            "name": "Buried Chest in leaf pile near Tama's house",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Shinshu Field",
+            "x": 827,
+            "y": 614
+          }
+        ]
+      },
+      {
+        "name": "Chest on Big Torii",
+        "sections": [
+          {
+            "name": "Chest on Big Torii",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Shinshu Field",
+            "x": 634,
+            "y": 824
+          }
+        ]
+      },
+      {
+        "name": "Freestanding chest in front of guardian sapling",
+        "sections": [
+          {
+            "name": "Freestanding chest in front of guardian sapling",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Shinshu Field",
+            "x": 484,
+            "y": 415
+          }
+        ]
+      },
+      {
+        "name": "Freestanding chest near Agata Forest Cave",
+        "sections": [
+          {
+            "name": "Freestanding chest near Agata Forest Cave",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Shinshu Field",
+            "x": 442,
+            "y": 757
+          }
+        ]
+      },
+      {
+        "name": "Freestanding chest near Tama's house",
+        "sections": [
+          {
+            "name": "Freestanding chest near Tama's house",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Shinshu Field",
+            "x": 816,
+            "y": 623
+          }
+        ]
+      },
+      {
+        "name": "Buried Chest in burning leaf pile behind Dojo",
+        "sections": [
+          {
+            "name": "Buried Chest in burning leaf pile behind Dojo",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Shinshu Field",
+            "x": 303,
+            "y": 627
+          }
+        ]
+      },
+      {
+        "name": "Buried Chest on Plateau near Ovens",
+        "sections": [
+          {
+            "name": "Buried Chest on Plateau near Ovens",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Shinshu Field",
+            "x": 450,
+            "y": 124
+          }
+        ]
+      },
+      {
+        "name": "Buried Chest on Plateau near Eastmost Clover",
+        "sections": [
+          {
+            "name": "Buried Chest on Plateau near Eastmost Clover",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Shinshu Field",
+            "x": 848,
+            "y": 489
+          }
+        ]
+      },
+      {
+        "name": "Freestanding chest on Plateau behind Thunderhead",
+        "sections": [
+          {
+            "name": "Freestanding chest on Plateau behind Thunderhead",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Shinshu Field",
+            "x": 670,
+            "y": 520
+          }
+        ]
+      },
+      {
+        "name": "Buried Chest on Plateau near Thunderhead",
+        "sections": [
+          {
+            "name": "Buried Chest on Plateau near Thunderhead",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Shinshu Field",
+            "x": 730,
+            "y": 424
+          }
+        ]
+      }
+    ]
+  }
+]
